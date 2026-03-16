@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>지출 관리 앱</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1 class="title">지출 관리 앱</h1>
+      </header>
+
+      <section class="message-section">
+        <div id="message" class="message hidden"></div>
+      </section>
+
+      <main class="main-layout">
+        <section class="panel">
+          <h2 class="section-title">지출 입력</h2>
+
+          <form id="expense-form" class="expense-form">
+            <input type="hidden" id="expense-id" />
+
+            <div class="form-group">
+              <label for="date">날짜</label>
+              <input type="date" id="date" required />
+            </div>
+
+            <div class="form-group">
+              <label for="category">카테고리</label>
+              <select id="category" required>
+                <option value="">선택하세요</option>
+                <option value="식비">식비</option>
+                <option value="교통">교통</option>
+                <option value="쇼핑">쇼핑</option>
+                <option value="카페">카페</option>
+                <option value="주거">주거</option>
+                <option value="기타">기타</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="description">내용</label>
+              <input type="text" id="description" required />
+            </div>
+
+            <div class="form-group">
+              <label for="amount">금액</label>
+              <input type="number" id="amount" min="0" required />
+            </div>
+
+            <div class="form-buttons">
+              <button type="submit" id="submit-button" class="btn btn-primary">
+                지출 추가
+              </button>
+              <button
+                type="button"
+                id="cancel-edit-button"
+                class="btn btn-secondary hidden"
+              >
+                수정 취소
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel">
+          <h2 class="section-title">통계</h2>
+
+          <div class="stats-grid">
+            <article class="stat-card">
+              <span class="stat-label">총 지출</span>
+              <strong id="total-expense" class="stat-value">0원</strong>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-label">평균 지출</span>
+              <strong id="average-expense" class="stat-value">0원</strong>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-label">항목 수</span>
+              <strong id="expense-count" class="stat-value">0건</strong>
+            </article>
+          </div>
+
+          <div class="category-summary-wrap">
+            <h3 class="small-title">카테고리별 합계</h3>
+            <ul id="category-summary" class="category-summary"></ul>
+          </div>
+        </section>
+
+        <section class="panel panel-wide">
+          <div class="toolbar">
+            <div class="toolbar-group">
+              <label for="filter-category">카테고리 필터</label>
+              <select id="filter-category">
+                <option value="all">전체</option>
+              </select>
+            </div>
+
+            <div class="toolbar-group">
+              <label for="sort-option">정렬</label>
+              <select id="sort-option">
+                <option value="date-desc">날짜 최신순</option>
+                <option value="date-asc">날짜 오래된순</option>
+                <option value="amount-desc">금액 높은순</option>
+                <option value="amount-asc">금액 낮은순</option>
+              </select>
+            </div>
+          </div>
+
+          <h2 class="section-title">지출 목록</h2>
+          <ul id="expense-list" class="expense-list"></ul>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

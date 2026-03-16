@@ -1,0 +1,11 @@
+{
+  "expenses": [
+    {
+      "date": "2026-03-11",
+      "category": "교통",
+      "description": "ㅇㅁㄴㅇㅁㅁㄴ",
+      "amount": 2313212312,
+      "id": 1
+    }
+  ]
+}

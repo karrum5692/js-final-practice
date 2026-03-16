@@ -1,0 +1,47 @@
+{
+  "expenses": [
+    {
+      "id": "1",
+      "date": "2024-03-03",
+      "category": "식비",
+      "description": "점심 식사",
+      "amount": 12000
+    },
+    {
+      "id": "2",
+      "date": "2025-07-21",
+      "category": "문화",
+      "description": "영화",
+      "amount": 30000
+    },
+    {
+      "id": "3",
+      "date": "2024-02-03",
+      "category": "기타",
+      "description": "보험금",
+      "amount": 80000
+    },
+    {
+      "id": "4",
+      "date": "2024-03-01",
+      "category": "쇼핑",
+      "description": "기타 구매",
+      "amount": 1000000
+    },
+    {
+      "id": "5",
+      "date": "2024-03-01",
+      "category": "교통",
+      "description": "버스비",
+      "amount": 50000
+    },
+    {
+      "date": "2026-03-04",
+      "category": "식비",
+      "description": "푸드코트 점심",
+      "amount": 12000,
+      "id": "6"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
